@@ -1,0 +1,16 @@
+{
+  "name": "2026 Fişim · Yılının Fişini Kes",
+  "short_name": "2026 Fişim",
+  "description": "12 soruda 2026'nın hesabını çıkar, fişini kes, hikâyende paylaş.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141219",
+  "theme_color": "#141219",
+  "lang": "tr",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
