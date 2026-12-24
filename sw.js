@@ -1,4 +1,4 @@
-const CACHE='yil-fisim-v1';
+const CACHE='yil-fisim-v2';
 const FILES=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','vendor/mediabunny.js'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('yil-fisim-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});

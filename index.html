@@ -278,7 +278,7 @@ addEventListener('hashchange',route);
 const go=h=>{if(location.hash===h)route();else location.hash=h};
 
 function home(){app.innerHTML=`<div class="wrap">${TOPBAR()}
-  <div class="hero"><span class="tag">YIL SONU HESABI</span><h1>2026'nın fişini <em>kes.</em></h1>
+  <div class="hero"><div data-3d="fis" style="height:180px;margin:-6px 0 6px"></div><span class="tag">YIL SONU HESABI</span><h1>2026'nın fişini <em>kes.</em></h1>
   <p>Kaç bardak çay içtin, kaç kez "pazartesi başlarım" dedin, kaç kilometre Reels kaydırdın? 12 soruda yılın hesabını çıkar, fişini hikâyende paylaş.</p></div>
   <div class="btns" style="margin-top:0"><button class="btn" id="h-go">🧾 Fişimi kes</button>${S.done?'<button class="btn g" id="h-see">Kestiğim fişi gör</button>':''}</div>
   <p class="note" style="margin-bottom:18px">1 dakika · üyelik yok · cevapların yalnızca telefonunda kalır</p>
@@ -591,5 +591,6 @@ a[href*="shopier.com"].hg1x-bare{display:inline-flex;align-items:center;gap:.35e
 </script>
 <!-- HG1X:end -->
 <script>/* Ziyaret sayacı */(function(){try{var k='yil-fisim',d=new Date().toISOString().slice(0,10),m='hg1v:'+k;if(localStorage.getItem(m)===d)return;localStorage.setItem(m,d);fetch('https://abacus.jasoncameron.dev/hit/hergun1proje/'+k,{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+<script src="/hergun1proje/3d.js?v=1" defer></script>
 </body>
 </html>
